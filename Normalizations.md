@@ -1,15 +1,22 @@
 Below are a list of normalizations the Recon tool uses:
 
 ### Warnings (non-blocking):
-- Fishing entity matches EEZ (via _is_home_eez_of_fishing_entity_id_) and Layer is 1
-- Fishing entity does not match EEZ (via _is_home_eez_of_fishing_entity_id_) and Layer is 2
-- Input type is _FAO_ and Catch type is _Unreported_
-- Year > 2010
+- Year greater than 2010
+- Original taxon name is not null
+- Original country fishing is not null
+- Original sector is not null
+- Catch amount greater than 15e6 for Peru
+- Catch amount greater than 5e6 for others
+- FAO is 27 and ICES is null
+- FAO is 21 and NAFO is null
+- Sector is subsistence and Layer is not 1
+- Layer is 2 or 3 and sector is not industrial
 
 ### Errors (blocks commit):
-- Input type is _Reconstructed_ and Catch type is _reported landings_
-- Input type is _FAO_, _ICES_, _NAFO_, or _CCAMLR_ and Catch type is NOT _reported landings_
-- Layer is not 1, 2 or 3
-- Year is not in the Year table
-- Lookup table mismatch (taxon_key to Taxon table, eez_id to EEZ table, etc)
-- Missing required field (fishing_entity, eez, fao_area, layer, sector, catch_type, year, taxon_name, amount, input_type)
+- Fishing entity and EEZ rule for Layer
+- Input type is reconstructed and Catch type is reported landings
+- Input type is not reconstructed and Catch type not reported landings
+- Layer is not 1, 2, or 3
+- Catch amount is zero or negative
+- Lookup table mismatch
+- Missing required field
