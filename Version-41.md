@@ -4,30 +4,30 @@
 * Aruba discards adjusted: 1) Taiwan longliners in 2009 adjusted to 0.2; 2) Venezuela longliners in 2009/2010 adjusted to 0.2; and 3) 0.1 discard rate applied to all years for bottom trawler; Aruba gear types assigned to input data and double entries (with same information but different catch amounts) combined into single entries.   
 * Harmonized Ref 220 and reconstruction reported landings in FAO 41 (1837 rows of ref ID 220 remain); double counts within Falkland reconstruction of MMF and skates: consists of multiple rows of disaggregated species and a doubled row of the grand total.
  	* Total reported landings in FAO 41 < FAO baseline in the 1980s… investigate
-- Juan Fernandez and Desventuradas input data was outdated  updated, but Merluccius species (M. australis and M. gayi gayi) removed as per author: Since I’ve been working on the fisheries of Juan Fernandez for quite some time now, I’ve come to notice that there is one species that was misreported by the government and we need to erase it for Juan Fernandez and Desventuradas.  Common hake or South Pacific hake is not part of the islands ecosystem and is only continental, although it was reported by the government in the data that was given to us. 
-- UK input data was outdated  updated; dredge discards were fixed (0.69 discard rate applied to original) and Scombridae added back into data base
-- Chile input data was outdated  updated; unreported Macruronus magellanicus (Patagonian grenadier) removed
-- Saint Vincent and the Grenadines 999 catches for the years 1989-2010 removed because they were large pelagics, but large pelagics were excluded from original reconstruction (from Gordon)
-- Removed all industrial catch from input data in Niue (tuna bycatch) including Ref 222 discards (from Kyrstn)
-- Mauritania MMF (100039) = functional group demersals changed to MMF pelagics (100339) (from Dyhia)
-- Removed industrial Swordfish (L3) in FAO 87
-- Reassigned Netherlands Antilles catches in FAO 34 from Sint Maarten to Curacao: FAO 2011 onwards have catches assigned specifically to Curacao in the Eastern Central Atlantic (originally assigned to Sint Maarten from Dyhia pers. Comm)
-- China reconstruction: reconstructed catches have OriginalFAOName and were filled out incorrectly so these fields were clearned;
-Industrial catches for A. solandri (Wahoo) and Scombroids missing (assigned L3?), added back into the input data except for FAO area 47 which double counts with Dyhia’s estimations; China DWF in FAO 34 missing (double count with Dyhia’s data, OK); removed industrial Xiphiidae (Swordfish) = L3; MMF 2007/2008 have been adjusted compared to KZ’s file, OK
-- Sierra Leone, Eq. Guinea, France Med, PEI taxon name / taxon notes inconsistency – taxonkey/taxon name correct so I removed the taxon notes
-- US West Coast taxon name taxon notes inconsistency – taxonkey/taxon name incorrect so I used the taxon notes
-- Sierra Leone Cybium (Scombridae) put into layer 3. Added back into input  ACTUALLY likely supposed to be “Cymbium” as it is referred to as ‘snails’ in the report
-- Set OrigTaxonKey = null when TaxonKey=OrigTaxonKey
-- Portugal Longnose velvet shark fixed to correct taxon key
-- Portugal and Libya Mediterranean slimehead fixed to correct taxon key
-- Carlarius assigned to Carlarius heudelotii (new taxon key assigned by Deng)
-- Spinefoot (assigned to genus) and Sillago (assigned to family) fixes
-- Equatorial Guinea taxon name problems corrected
-- Coral removed from Bouvet Island (Norway) and Antarctica Islands
-- RefID = null fixes; Bosnia and Herzegovina, Eritrea, Madagascar, Slovenia, Somalia, Sudan, Seychelles, Saudi Arabia (Red Sea and Persian Gulf), Mayotte (France), Jordan, Panama, Indonesia (Eastern and Central), Tunisia, Montenegro, Curacao, Australia, Bermuda, Barbados, Chile (mainland and oceanic islands), St Vincent and Grenadines, Romania, Sint Maarten, Egypt, UAE, Ukraine, Russia (Black and Baltic Seas), Bermuda, Croatia, Guatemala – still cases where refID = null; need to finish
-- RefID table updated: Brazil oceanic islands split from Brazil mainland and assigned to 227; France Med (918) reassigned to 230; St. Paul and Amsterdam reassigned to 231
-- Double count in Norfolk: Australia fishing in Norfolk (all industrial) + Norfolk fishing in Norfolk (Artisanal, Recreational and Subsistence) and all unreported; removed Australian mainland catches which had the original sector column filled out according to Norfolk’s breakdown
-- Costa Rica (Pacific and Caribbean) double counts removed: when new version was inserted into input the old set was not removed
+* Juan Fernandez and Desventuradas input data was outdated  updated, but Merluccius species (M. australis and M. gayi gayi) removed as per author: Since I’ve been working on the fisheries of Juan Fernandez for quite some time now, I’ve come to notice that there is one species that was misreported by the government and we need to erase it for Juan Fernandez and Desventuradas.  Common hake or South Pacific hake is not part of the islands ecosystem and is only continental, although it was reported by the government in the data that was given to us. 
+* UK input data was outdated  updated; dredge discards were fixed (0.69 discard rate applied to original) and Scombridae added back into data base.
+* Chile input data was outdated  updated; unreported Macruronus magellanicus (Patagonian grenadier) removed.
+* Saint Vincent and the Grenadines 999 catches for the years 1989-2010 removed because they were large pelagics, but large pelagics were excluded from original reconstruction (from Gordon).
+* Removed all industrial catch from input data in Niue (tuna bycatch) including Ref 222 discards (from Kyrstn).
+* Mauritania MMF (100039) = functional group demersals changed to MMF pelagics (100339) (from Dyhia).
+* Removed industrial Swordfish (L3) in FAO 87.
+* Reassigned Netherlands Antilles catches in FAO 34 from Sint Maarten to Curacao: FAO 2011 onwards have catches assigned specifically to Curacao in the Eastern Central Atlantic (originally assigned to Sint Maarten from Dyhia pers. Comm).
+* China reconstruction: reconstructed catches have OriginalFAOName and were filled out incorrectly so these fields were clearned.
+* Industrial catches for A. solandri (Wahoo) and Scombroids missing (assigned L3?), added back into the input data except for FAO area 47 which double counts with Dyhia’s estimations; China DWF in FAO 34 missing (double count with Dyhia’s data, OK); removed industrial Xiphiidae (Swordfish) = L3; MMF 2007/2008 have been adjusted compared to KZ’s file, OK.
+* Sierra Leone, Eq. Guinea, France Med, PEI taxon name / taxon notes inconsistency – taxonkey/taxon name correct so taxon notes removed.
+* US West Coast taxon name taxon notes inconsistency – taxonkey/taxon name incorrect so taxon notes used.
+* Sierra Leone Cybium (Scombridae) put into layer 3. Added back into input  ACTUALLY likely supposed to be “Cymbium” as it is referred to as ‘snails’ in the report. [VERIFY]
+* Set OrigTaxonKey = null when TaxonKey=OrigTaxonKey
+* Portugal Longnose velvet shark fixed to correct taxon key
+* Portugal and Libya Mediterranean slimehead fixed to correct taxon key
+* Carlarius assigned to Carlarius heudelotii (new taxon key assigned by Deng)
+* Spinefoot (assigned to genus) and Sillago (assigned to family) fixes
+* Equatorial Guinea taxon name problems corrected
+* Coral removed from Bouvet Island (Norway) and Antarctica Islands
+* RefID = null fixes; Bosnia and Herzegovina, Eritrea, Madagascar, Slovenia, Somalia, Sudan, Seychelles, Saudi Arabia (Red Sea and Persian Gulf), Mayotte (France), Jordan, Panama, Indonesia (Eastern and Central), Tunisia, Montenegro, Curacao, Australia, Bermuda, Barbados, Chile (mainland and oceanic islands), St Vincent and Grenadines, Romania, Sint Maarten, Egypt, UAE, Ukraine, Russia (Black and Baltic Seas), Bermuda, Croatia, Guatemala – still cases where refID = null; [not completely done yet, need to finish in version 42]
+* RefID table updated: Brazil oceanic islands split from Brazil mainland and assigned to 227; France Med (918) reassigned to 230; St. Paul and Amsterdam reassigned to 231
+* Double count in Norfolk: Australia fishing in Norfolk (all industrial) + Norfolk fishing in Norfolk (Artisanal, Recreational and Subsistence) and all unreported; removed Australian mainland catches which had the original sector column filled out according to Norfolk’s breakdown
+* Costa Rica (Pacific and Caribbean) double counts removed: when new version was inserted into input the old set was not removed
 - Saint Vincent and Barbados Wahoo Industrial domestic catches were excluded and put into L3(?). Put back into input data.
 - Romania Atlantic bonito Industrial domestic catches were excluded and put into L3(?). Put back into input data.
 - France (Atlantic): input data had lots of catches reassigned to outside EEZ (big drop in domestic catches from 1950-1973; total catches, species, sector, etc. same). Re-used original reconstruction except reassigned domestic catches in ICES area I, II a, II b, IV a, IX b, VI, VII a, VII b, VII b+c, VII c, VII f, VII g, VII j, VII k, VIII e, X, X a, XII a to 999 (quick fix). Sector already industrial (including those that were previously changed from Artisanal to Industrial). Redid species breakdown – originally all species moved to family despite being broken down by species on ICES. Discards/Unreported with blank OriginalFAONames left in family level. OriginalFAOName should be blank for reconstructed catches.
