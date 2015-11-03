@@ -11,8 +11,7 @@ REf ID 220 errors corrected.
 Ref ID 220 errors corrected.  
 ## Version 41
 ### FAO 21 (Atlantic, Northwest): by Eric
-All Ref ID 220 catches removed.  
-Doubles removed.  
+All Ref ID 220 catches removed. Doubles removed.  
 ### FAO 41 (Atlantic, Southwest): by Eric and Lincoln
 Harmonized Ref 220 and reconstruction reported landings (where FAO > national, add the difference as Ref 220; where FAO < national, remove Ref 220 entries). Doubles removed. EEZID=999 allocated to proper EEZs.  
 ### FAO 47 (Atlantic, Southeast): by Eric
