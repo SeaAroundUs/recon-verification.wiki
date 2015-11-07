@@ -20,3 +20,4 @@ Below are a list of normalizations the Recon tool uses:
 - Catch amount is zero or negative
 - Lookup table mismatch
 - Missing required field
+- Rare taxa should be excluded
