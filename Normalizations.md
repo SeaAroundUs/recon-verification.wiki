@@ -14,6 +14,7 @@ Below are a list of normalizations the Recon tool uses:
 
 ### Errors (blocks commit):
 - Fishing entity and EEZ rule for Layer
+- Layer 3 taxa should be Layer 3
 - Input type is reconstructed and Catch type is reported landings
 - Input type is not reconstructed and Catch type not reported landings
 - Layer is not 1, 2, or 3
