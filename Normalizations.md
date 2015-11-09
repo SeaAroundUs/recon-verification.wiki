@@ -13,7 +13,7 @@ Below are a list of normalizations the Recon tool uses:
 - Layer is 2 or 3 and sector is not industrial
 
 ### Errors (blocks commit):
-- Layer is correct (determined by EEZ, Fishing Entity, and Taxon)
+- Layer is incorrect (determined by EEZ, Fishing Entity, and Taxon)
 - Input type is reconstructed and Catch type is reported landings
 - Input type is not reconstructed and Catch type not reported landings
 - Layer is not 1, 2, or 3
