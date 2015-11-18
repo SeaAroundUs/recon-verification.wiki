@@ -1,7 +1,7 @@
 Below are a list of normalizations the Recon tool uses:
 
 ### Warnings (non-blocking):
-- Year greater than 2010
+- Year greater than the max year
 - Original taxon name is not null
 - Original country fishing is not null
 - Original sector is not null
