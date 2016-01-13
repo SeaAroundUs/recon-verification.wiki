@@ -49,15 +49,15 @@ Here is a brief file-by-file breakdown of what each file in the project does:
 
 
 ### Distribution module
-- `distribution/templates/distribution.html`
+- `distribution/templates/distribution.html`: template for the distribution page
 
 - `distribution/__init__.py`: placeholder file, do not touch
 
-- `distribution/aquamaps.py`
+- `distribution/aquamaps.py`: contains get_map(genus, species) which returns an html fragment consisting of a linked image of the aquamaps distribution of the given genus and species.
 
-- `distribution/urls.py`
+- `distribution/urls.py`: routes distribution urls
 
-- `distribution/views.py`
+- `distribution/views.py`: contains view logic for distribution page
 
 ### Reconstruction verification module
 - `reconstruction_verification/static/..`: css and javascript for the front end
