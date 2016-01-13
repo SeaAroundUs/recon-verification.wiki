@@ -34,8 +34,8 @@ Below are a list of normalizations the Recon tool uses and the views that power 
 - Catch amount is zero or negative
     - `v_raw_catch_amount_zero_or_negative`, `v_catch_amount_zero_or_negative`
 - Lookup table mismatch
-    - `v_raw_catch_lookup_mismatch`
+    - `v_raw_catch_lookup_mismatch`, (no equivalent for `catch`)
 - Missing required field
-    - `v_raw_catch_missing_required_field`
+    - `v_raw_catch_missing_required_field`, (no equivalent for `catch`)
 - Rare taxa should be excluded
     - `v_raw_catch_taxa_is_rare`, `v_catch_taxa_is_rare`
