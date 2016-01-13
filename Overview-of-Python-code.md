@@ -60,20 +60,20 @@ Here is a brief file-by-file breakdown of what each file in the project does:
 `distribution/views.py`
 
 ### Reconstruction verification module
-`reconstruction_verification/static/..`
+`reconstruction_verification/static/..`: css and javascript for the front end
 
-`reconstruction_verification/templates/_includes/nav_bar.html`
+`reconstruction_verification/templates/_includes/nav_bar.html`: template for the nav bar used on every page
 
-`reconstruction_verification/templates/_layouts/base.html`
+`reconstruction_verification/templates/_layouts/base.html`: base template all other templates are added to. the head tag used for every html file is in here
 
 `reconstruction_verification/__init__.py`: placeholder file, do not touch
 
-`reconstruction_verification/local_settings.py`
+`reconstruction_verification/local_settings.py`: this file is where sensitive pieces of configuration belong. this file should NEVER be commit to git and is in the `.gitignore` file. Repeat **DO NOT** ever commit this to source control.
 
-`reconstruction_verification/local_settings_template.py`
+`reconstruction_verification/local_settings_template.py`: template to create the `reconstruction_verification/local_settings.py` file. Copy and rename to `reconstruction_verification/local_settings.py` as part of a deploy or when running locally
 
-`reconstruction_verification/settings.py`
+`reconstruction_verification/settings.py`: global settings for the app. **DO NOT** put any sensitive information in here like database connection info, secret keys, etc
 
-`reconstruction_verification/urls.py`
+`reconstruction_verification/urls.py`: base url patterns file that uses all the other `urls.py` file
 
-`reconstruction_verification/wsgi.py`
+`reconstruction_verification/wsgi.py`: WSGI settings, used by the web server to run the application
