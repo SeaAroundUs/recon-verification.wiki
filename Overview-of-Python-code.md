@@ -19,7 +19,7 @@ Here is a brief file-by-file breakdown of what each file in the project does:
 
 
 ### Data ingest module
-`data_ingest/migrations/__init__.py`
+`data_ingest/migrations/__init__.py`: placeholder file, do not touch
 
 `data_ingest/template/browse_upload.html`
 
@@ -29,7 +29,7 @@ Here is a brief file-by-file breakdown of what each file in the project does:
 
 `data_ingest/template/health.html`
 
-`data_ingest/__init__.py`
+`data_ingest/__init__.py`: placeholder file, do not touch
 
 `data_ingest/custom.py`
 
@@ -51,7 +51,7 @@ Here is a brief file-by-file breakdown of what each file in the project does:
 ### Distribution module
 `distribution/templates/distribution.html`
 
-`distribution/__init__.py`
+`distribution/__init__.py`: placeholder file, do not touch
 
 `distribution/aquamaps.py`
 
@@ -66,7 +66,7 @@ Here is a brief file-by-file breakdown of what each file in the project does:
 
 `reconstruction_verification/templates/_layouts/base.html`
 
-`reconstruction_verification/__init__.py`
+`reconstruction_verification/__init__.py`: placeholder file, do not touch
 
 `reconstruction_verification/local_settings.py`
 
