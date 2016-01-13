@@ -21,31 +21,31 @@ Here is a brief file-by-file breakdown of what each file in the project does:
 ### Data ingest module
 `data_ingest/migrations/__init__.py`: placeholder file, do not touch
 
-`data_ingest/template/browse_upload.html`
+`data_ingest/template/browse_upload.html`: template for Browse & Upload page, http://recon.seaaroundus.org/data_ingest/browse-upload/
 
-`data_ingest/template/custom.html`
+`data_ingest/template/custom.html`: template for the Custom Views page, http://recon.seaaroundus.org/data_ingest/custom/
 
-`data_ingest/template/edit_normalize.html`
+`data_ingest/template/edit_normalize.html`: template for the Edit & Normalize page (the page with the javascript editor for data)
 
-`data_ingest/template/health.html`
+`data_ingest/template/health.html`: template for the Health reports page, recon.seaaroundus.org/data_ingest/health/
 
 `data_ingest/__init__.py`: placeholder file, do not touch
 
-`data_ingest/custom.py`
+`data_ingest/custom.py`: logic to drive the Custom Views page
 
-`data_ingest/forms.py`
+`data_ingest/forms.py`: file upload form, used for uploading spreadsheets
 
-`data_ingest/ingest.py`
+`data_ingest/ingest.py`: most of the logic to drive committing, normalization, and error checking lives here
 
-`data_ingest/models.py`
+`data_ingest/models.py`: models representing the file upload and raw_catch tables, all other models are in `catch/models.py`
 
-`data_ingest/urls.py`
+`data_ingest/urls.py`: url patterns for all the main pages of the side
 
-`data_ingest/util.py`
+`data_ingest/util.py`: helper classes for a number of random pieces of logic
 
-`data_ingest/views.py`
+`data_ingest/views.py`: views that handle exposing business logic to the templates via url patterns found in `data_ingest/urls.py`
 
-`data_ingest/warning_error.py`
+`data_ingest/warning_error.py`: models representing all the database views that drive the error and warning logic
 
 
 ### Distribution module
