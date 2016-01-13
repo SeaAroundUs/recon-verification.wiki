@@ -1,21 +1,21 @@
 Here is a brief file-by-file breakdown of what each file in the project does:
 
 ### Catch module:
-`catch/migrations/__init__.py`
+`catch/migrations/__init__.py`: placeholder file, do not touch
 
-`catch/templates/home.html`
+`catch/templates/home.html`: template for the home page, http://recon.seaaroundus.org/
 
-`catch/__init__.py`
+`catch/__init__.py`: placeholder file, do not touch
 
-`catch/admin.py`
+`catch/admin.py`: configuration for the Lookup Tables section, http://recon.seaaroundus.org/admin/
 
-`catch/logging.py`
+`catch/logging.py`: used to record table edits made in the Lookup Tables section
 
-`catch/models.py`
+`catch/models.py`: models representing tables in the database
 
-`catch/urls.py`
+`catch/urls.py`: homepage url pattern
 
-`catch/views.py`
+`catch/views.py`: homepage view 
 
 
 ### Data ingest module
