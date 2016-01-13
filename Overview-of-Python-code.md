@@ -46,3 +46,34 @@ Here is a brief file-by-file breakdown of what each file in the project does:
 `data_ingest/views.py`
 
 `data_ingest/warning_error.py`
+
+
+### Distribution module
+`distribution/templates/distribution.html`
+
+`distribution/__init__.py`
+
+`distribution/aquamaps.py`
+
+`distribution/urls.py`
+
+`distribution/views.py`
+
+### Reconstruction verification module
+`reconstruction_verification/static/..`
+
+`reconstruction_verification/templates/_includes/nav_bar.html`
+
+`reconstruction_verification/templates/_layouts/base.html`
+
+`reconstruction_verification/__init__.py`
+
+`reconstruction_verification/local_settings.py`
+
+`reconstruction_verification/local_settings_template.py`
+
+`reconstruction_verification/settings.py`
+
+`reconstruction_verification/urls.py`
+
+`reconstruction_verification/wsgi.py`
