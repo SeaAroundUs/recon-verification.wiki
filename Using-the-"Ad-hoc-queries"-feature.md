@@ -15,11 +15,17 @@ _NOTE: instead of deleting old queries, please uncheck the "active" checkbox ins
 
 _ANOTHER NOTE: the form does not check the syntax or validity of the query. The responsibility for this is on the author and the reviewer of the query._
 
-### Reviewing a query
-TODO
+### Approving a query
+A query must be "approved" by a superuser before it can be run by any user.
 
-### Approving a query for use
-TODO
+To approve a query: the superuser navigates to the appropriate query page, reviews the query for syntax and appropriate usage, and presses the "Approve query" button.
+
+[TODO IMAGE]
+
+### Authorizing a query for use
+Once a query is approved for use it can be run by any superuser. Normal users can be authorized to run a query by a superuser.
+
+To authorize a query for user by a specific user: the superuser navigates to the appropriate query page, selects the user he or she wishes to authorize from the dropdown, and presses the "Authorize user" button.
 
 ### Running a query
 TODO
