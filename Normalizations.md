@@ -25,10 +25,10 @@ Below are a list of normalizations the Recon tool uses and the views that power 
 ### Errors (blocks commit):
 - Layer is incorrect (determined by EEZ, Fishing Entity, and Taxon)
     - `v_raw_catch_fishing_entity_and_eez_not_aligned`, `v_catch_fishing_entity_and_eez_not_aligned`
-- Input type is reconstructed and Catch type is reported landings
-    - `v_raw_catch_input_reconstructed_catch_type_reported`, `v_catch_input_reconstructed_catch_type_reported`
-- Input type is not reconstructed and Catch type not reported landings
-    - `v_raw_catch_input_not_reconstructed_catch_type_not_reported`, `v_catch_input_not_reconstructed_catch_type_not_reported`
+- Input type is reconstructed and Reporting Status is reported
+    - `v_raw_catch_input_reconstructed_reporting_status_reported`, `v_catch_input_reconstructed_reporting_status_reported`
+- Input type is not reconstructed and Reporting Status not reported
+    - `v_raw_catch_input_not_reconstructed_reporting_staus_unreported`, `v_catch_input_not_reconstructed_reporting_status_unreported`
 - Layer is not 1, 2, or 3
     - `v_raw_catch_layer_not_in_range`, `v_catch_layer_not_in_range`
 - Catch amount is zero or negative
