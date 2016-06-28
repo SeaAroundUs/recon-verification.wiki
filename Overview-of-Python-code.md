@@ -60,7 +60,9 @@ Here is a brief file-by-file breakdown of what each file in the project does:
 - `distribution/views.py`: contains view logic for distribution page
 
 ### Reconstruction verification module
-- `reconstruction_verification/static/..`: css and javascript for the front end
+- `reconstruction_verification/static/css`: css for the front end pages
+
+- `reconstruction_verification/static/js`: vendor and project javascript for the front end
 
 - `reconstruction_verification/templates/_includes/nav_bar.html`: template for the nav bar used on every page
 
@@ -77,3 +79,4 @@ Here is a brief file-by-file breakdown of what each file in the project does:
 - `reconstruction_verification/urls.py`: base url patterns file that uses all the other `urls.py` file
 
 - `reconstruction_verification/wsgi.py`: WSGI settings, used by the web server to run the application
+
