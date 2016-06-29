@@ -15,3 +15,7 @@
 http://tools.seaaroundus.org/job/sau-prod-integration-sync-to-qa-db/
 ```
 Then just click the 'Build Now' button on that build page. Wait till the build completes before running your experiments in the QA environment. This build does take some minutes to deliver and prep all the data between the 2 environments.
+
+**Q** When pulling up raw_catch data for viewing/tweaking, if I use the source_file_id value of 1, I always end up with a large number of records to handle? Why?
+
+**A** Back when we started the process to move recon from its early stage to be production ready, we needed to seed the integration database with a baseline dataset. And since at that point, V41 was the latest dataset, we loaded the integration db with the entire V41 dataset. But, since recon was not in a state that would allow us to load this data effectively, we opted to load this data via a backdoor method. We created scripts to transfer V41 data from Merlin input tables to the integration db and insert that data directly into the recon.raw_catch table in the integration db. Of course, we needed to come up with source_file_id for this data load operation. A single source_file_id record was created and assigned the value 1. Over the next 2 releases, some of that initial V41 data were extracted, adjusted and re-uploaded under different source_file_id because by then we have the recon's upload GUI working as expected. But, all those fixes still cover only a relative smaller subset of the original V41 dataset. So, the bulk of the V41 data is still assigned to source_file_id 1.
