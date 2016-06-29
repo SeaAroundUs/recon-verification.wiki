@@ -1,3 +1,5 @@
+Recon data upload [template](https://github.com/SeaAroundUs/recon-verification/blob/master/reconstruction_verification/static/template.xlsx) allow users to upload catch data in the more flexible text format for most data fields (taxon name, fishing entity name, etc.) to the raw_catch table. But for down-line processes, the associated IDs columns in the raw_catch table need to be assigned the primary key values corresponding to each of the input text fields. The primary key lookup and assignment process is what's referred to as normalization in recon-verification.
+
 Below are a list of normalizations the Recon tool uses and the views that power these checks:
 
 ### Warnings (non-blocking):
