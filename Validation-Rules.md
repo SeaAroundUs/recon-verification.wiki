@@ -1,5 +1,3 @@
-## Validation rules
-
 Below are the views that power the Recon tool's Health page:
 
 ### Warnings (non-blocking):
