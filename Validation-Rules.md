@@ -1,4 +1,4 @@
-Below are the views that power the Recon tool's Health page:
+Below are the database views created in the integration database that power the Recon tool's Health page. 
 
 ### Warnings (non-blocking):
 - Year greater than the max year
@@ -39,3 +39,15 @@ Below are the views that power the Recon tool's Health page:
     - `v_raw_catch_missing_required_field`, (no equivalent for `catch`)
 - Rare taxa should be excluded
     - `v_raw_catch_taxa_is_rare`, `v_catch_taxa_is_rare`
+- Taxon lat_north is null
+    - `v_distribution_taxon_lat_north_null`
+- Taxon lat_south is null
+    - `v_distribution_taxon_lat_south_null`
+- Taxon min_depth is null
+    - `v_distribution_taxon_min_depth_null`
+- Taxon max_depth is null
+    - `v_distribution_taxon_max_depth_null`
+- FAO areas in taxon habitat's found_in_fao_area_id do not overlap with its extent
+    - `v_distribution_taxon_habitat_fao_not_overlap_extent`
+- Taxon extent is available, but no corresponding habitat record found
+    - `v_distribution_taxon_extent_available_but_no_habitat`
