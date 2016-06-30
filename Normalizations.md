@@ -22,6 +22,6 @@ For performance reasons, the actual work to assign values to the columns above i
 ```
 function recon.normalize_raw_catch_by_ids(i_raw_catch_ids int[]) returns void
 ```
-As seen, this db stored function takes a list of raw_catch ids as input, therefore Recon's Normalize functionality will batch up requested raw_catch ids into batches of 5000 ids each and invoke this db stored function.
+As seen, this db stored function takes a list of raw_catch ids as input, therefore Recon's Normalize functionality will batch up requested raw_catch ids into batches of 5000 ids each and invoke this db stored function for each batch.
 
 See also this [page](https://github.com/SeaAroundUs/recon-verification/wiki/Normalize-&-Commit-workflows) for the actual workflow of how normalization and commit work together in Recon.
