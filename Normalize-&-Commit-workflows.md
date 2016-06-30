@@ -1,3 +1,7 @@
+Normalization assigns primary key to IDs columns in the recon.raw_catch table only. We next need to push data from the recon.raw_catch table to the recon.catch table. It is the data in the recon.catch table what we would send to Merlin for allocation. The Recon's Edit&Normalize page provides the "Commit Page" functionality push data to the recon.catch table. 
+
+Below are brief summaries of the normalization and commit workflows:
+
 ### Normalization workflow
 A brief summary of the normalization and error/warning steps:
 
