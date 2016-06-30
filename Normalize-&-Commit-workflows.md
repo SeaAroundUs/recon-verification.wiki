@@ -7,11 +7,7 @@ A brief summary of the normalization and error/warning steps:
     - Exception: for `EEZ_ID` 0 is a legit value, so we use NULL instead
 4. Save all changes to the database
 5. Use the warning/error views to check for warnings/errors in the updated set of data
-    - We do this by selecting form the views where the raw_catch_id is part of our working set
-
-Normalization is an important part of database management, read more about it here:
-https://en.wikipedia.org/wiki/Database_normalization
-
+    - We do this by selecting from the views where the raw_catch_id is part of our working set
 
 ### Commit workflow
 A brief summary of the commit workflow:
