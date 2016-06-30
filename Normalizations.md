@@ -20,7 +20,7 @@ last_modified
 
 For performance reasons, the actual work to assign values to the columns above is provided by the database stored function recon.normalize_raw_catch_by_ids and its signature is:
 ```
-create or replace function recon.normalize_raw_catch_by_ids(i_raw_catch_ids int[]) returns void
+function recon.normalize_raw_catch_by_ids(i_raw_catch_ids int[]) returns void
 ```
 As seen, this db stored function takes a list of raw_catch ids as input, therefore Recon's Normalize functionality will batch up requested raw_catch ids into batches of 5000 ids each and invoke this db stored function.
 
