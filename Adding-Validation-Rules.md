@@ -32,7 +32,7 @@
 
 ```
 explain SELECT rc.taxon_key as id, sum(amount) 
-  FROM recon.raw_catch rc 
+ FROM recon.raw_catch rc 
  WHERE rc.taxon_key not in (select t.taxon_key from distribution.taxon_distribution t)
  GROUP BY rc.taxon_key 
 HAVING sum(amount) > 1000;
