@@ -28,7 +28,7 @@
 # Stage 2: Testing on Local DB
 
 Refer to: [Setting up a sandbox environment] (https://github.com/SeaAroundUs/lore/wiki/Setting-up-a-sandbox-environment)  
-Refer to: [Importing Tables from Different Servers] (https://github.com/SeaAroundUs/lore/wiki/How-to-Import-Data-between-Different-Servers-on-Postgres)  
+Refer to: [Importing tables from different servers] (https://github.com/SeaAroundUs/lore/wiki/How-to-Import-Data-between-Different-Servers-on-Postgres)  
 
 *   Ideally, start with a small sample size to ensure that the validation rule is flagging only the errors that you expect it to find. Connect to your local recon tool and refresh your new validation rule. It should flag all errors.
 
