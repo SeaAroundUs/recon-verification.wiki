@@ -1,5 +1,7 @@
 # Stage 1: Adding a Validation Rule
 
+**You will need to create an evolving migration script during this process as the changes to the code below will be run in QA (and again in prod): [Sample Migration Script] (https://github.com/SeaAroundUs/integration-database/blob/master/migration/2016-08-26_Validation_Rules_batch.sql)**
+
 *   To view the current list of validation rules, execute: ```select * from recon.validation_rule order by rule_id;```
 
     - Notice the rule id numbering system. There are intentional ranges of IDs so that we can quickly group related rules together while also providing room to grow each range.
@@ -24,4 +26,24 @@
 *   Open the warning_error.py file in the data_ingest sub-directory of the recon-verification repo. Follow the template of previous error views. Note that the message and view should match the populate_recon.sql file. Then, scroll to the bottom and add the class and its properties.
 
 # Stage 2: Testing on Local DB
-# Stage 3: Committing to QA
+
+Refer to: [Setting up a sandbox environment] (https://github.com/SeaAroundUs/lore/wiki/Setting-up-a-sandbox-environment)  
+Refer to: [Importing Tables from Different Servers] (https://github.com/SeaAroundUs/lore/wiki/How-to-Import-Data-between-Different-Servers-on-Postgres)  
+
+*   Ideally, start with a small sample size to ensure that the validation rule is flagging only the errors that you expect it to find. Connect to your local recon tool and refresh your new validation rule. It should flag all errors.
+
+*   Apply your fixes and refresh the validation rule. It should flag less (or no) errors.
+
+*   Once you are sure that your validation rule behaves correctly, induce a stress test. Execute the query on a larger sample size; remember, the current input data totals millions of rows that your query will be run against. The target here is to ensure that the page does not timeout when refreshing validation rules.
+
+# Stage 3: Committing to QA and Prod
+
+*   Open your migration script and run it against the QA server.
+
+*   Commit all of your changes to code as well as your running migration script to GIT.
+
+    - In summary, we made three changes: A) populate_recon.sql in the int-db; B) view_recon.sql in the int-db; and C) warning_error.py in the data_ingest subdir of recon-verification
+
+*   Connect to the QA recon tool and test.
+
+*   Once everything is working as expected, re-run the migration script against the prod server and continue testing.
