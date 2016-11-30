@@ -23,9 +23,8 @@
 
 *   Open the warning_error.py file in the data_ingest sub-directory of the recon-verification repo. Follow the template of previous error views. Note that the message and view should match the populate_recon.sql file. Then, scroll to the bottom and add the class and its properties.
 
-# Stage 2: Importing Tables
-# Stage 3: Testing on Local DB
-# Stage 4: Committing to QA
+# Stage 2: Testing on Local DB
+# Stage 3: Committing to QA
 # Sample Exercise: Optimizing Queries
 
 *  Copy the raw query behind the view and run explain on it, like this:
