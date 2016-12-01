@@ -113,7 +113,8 @@ It is **essential** you use Google Chrome when integrating data via the recon to
     - amount / adjustment_factor = **original amount**    
 
   - gear_type (character)
-
+    - _currently optional, but will eventually be required_
+    - _will match the master.gear table_ 
 
   - forward_carry_rule (character)
     - **should** include only notes specific to what was done for the carry forward (ex. interpolations, proportions, etc.)
@@ -129,7 +130,6 @@ It is **essential** you use Google Chrome when integrating data via the recon to
 
   - taxon_notes (character)
     - **should** only include any other taxonomic information that cannot go into the original_taxon_name
-
 
   - [x] 
   - [x] 
