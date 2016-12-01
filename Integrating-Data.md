@@ -5,7 +5,7 @@ It is **essential** you use Google Chrome when integrating data via the recon to
 
 * Click on the Browse & Upload tab and download the current template. All data that will be integrated into the recon.raw_catch input table **must** match these headers and their order. Moreover,
 
-  - [x] All required columns are populated (ie. not null) and are in the correct format (**case-sensitive**)
+  - [x] All **required** columns are populated (ie. not null) and are in the correct format (**case-sensitive**)
 
   - fishing_entity (character)  
     - **must** exist in the master.fishing_entity table under the 'name' column
@@ -42,6 +42,8 @@ It is **essential** you use Google Chrome when integrating data via the recon to
     - **must** exist in the master.time table under the 'year' column.
 
   - taxon_name (character)
+    - **exclude** mammals, amphibians, aquatic plants, sponges, corals, marine worms, etc.
+    - **exclude** exclusively freshwater species unless they occur in the Baltic and **include** those that are brackish
     - **must** exist in the master.taxon table under the 'scientific_name' column.
     - **must not** have is_retired = TRUE in the master.taxon table.    
     - **must not** exist in the master.rare_taxon
@@ -58,10 +60,77 @@ It is **essential** you use Google Chrome when integrating data via the recon to
     - **must** be Reconstructed if catch_type = Landings / Discards and reporting_status = Unreported
     - ICES corresponds to FAO Area 27
     - NAFO corresponds to FAO Area 21
-    - CCAMLR corresponds to FAO Area 48, 58 and 88
+    - CCAMLR corresponds to FAO Areas 48, 58 and 88
 
-  - [x] 
-  - [x] 
+  - [x] All **situational** columns are populated (ie. not null) and are in the correct format (**case-sensitive**)
+
+  - ices_area (character)
+    - **must** exist only if FAO Area = 27.
+    - **must** exist in the recon.ices_area table under the 'ices_area' column.
+    - **must** exist as a proper combo in the geo.eez_ices_combo table
+      - **Note** that ices_area = 26 <> ices_area = 26.0 and should be formatted like the former
+
+  - nafo_division (character)
+    - **must** exist only if FAO Area = 21.
+    - **must** exist in the recon.nafo table under the 'nafo_division' column.
+    - **must** exist as a proper combo in the geo.eez_nafo_combo table
+      - **Note** that nafo_division = 1 <> ices_area = 1.0 and should be formatted like the former
+
+  - ccamlr_area (character)
+    - **must** exist only if FAO Area = 48, 58 or 88.  
+    - **must** exist as a proper combo in the geo.eez_ccamlr_combo table
+
+  - [x] All **optional** columns are in the correct format
+
+  - original_country_fishing (character)
+    - may denote former fishing entities (ex. USSR, Yugoslavia, Netherlands Antilles, etc.) 
+    - may denote re-flagging (including vessels that catch was landed by)
+
+  - eez_sub_area (character)
+    - spatial information on EEZs that span across multiple areas (ie. if you want to indicate that catch was specific to 'The Grenadines' for EEZ 'Saint Vincent & the Grenadines')
+    - spatial information on the body of water (ex. Levant Sea, North Adriatic, North Tyrrhenian, etc.)
+
+  - subregional_area (character)
+    - direction, coordinates, etc. (ex. North, North Coast, 37.3.1a GFCM-22, etc.)
+
+  - province_state (character)
+    - constituent islands, provinces, areas etc. (ex. New Jersey, Rio Grande do Norte, Tongatapu, etc.)
+
+  - original_sector (character)  
+    - **must** exist in the master.sector_type table under the 'name' column
+    - if a sector must be reassigned (particularly due to logic and rules), then add the sector here
+
+  - original_taxon_name (character)
+    - original taxa that do not have a taxon key, distribution or is retired
+    - **should** be a single taxonomic entity (species, genus, family, etc.) 
+
+  - original_fao_name (character)
+    - to match the nomenclature of the reported source (ie. FAO, ICES, National, etc.)
+    - **should** only be populated where input_type <> Reconstructed
+
+  - adjustment_factor (numerical)
+    - **must** be 0 < x < 1
+    - amount / adjustment_factor = **original amount**    
+
+  - gear_type (character)
+
+
+  - forward_carry_rule (character)
+    - **should** include only notes specific to what was done for the carry forward (ex. interpolations, proportions, etc.)
+
+  - disaggregation_rule (character)
+    - **should** include only notes specific to what was done to dis-aggregate spatial catch (ex. ICES not specified assigned to areas a, b, c, etc.)
+
+  - layer_rule (character)
+    - _currently not in use_
+
+  - notes (character)
+    - **should** only include important information that cannot go into any other column
+
+  - taxon_notes (character)
+    - **should** only include any other taxonomic information that cannot go into the original_taxon_name
+
+
   - [x] 
   - [x] 
   - [x] 
