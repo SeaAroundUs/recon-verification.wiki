@@ -3,7 +3,7 @@ It is **essential** you use Google Chrome when integrating data via the recon to
 
 * In Chrome, navigate to recon: recon.seaaroundus.org
 
-* Click on the Browse & Upload tab and download the current template. Any data that you upload **must** match these headers.
+* Click on the Browse & Upload tab and download the current template. All data that will be integrated into the recon.raw_catch input table **must** match these headers and their order. Moreover,
 
   - [x] All required columns are populated (ie. not null) and are in the correct format (**case-sensitive**)
 
@@ -19,8 +19,8 @@ It is **essential** you use Google Chrome when integrating data via the recon to
 
   - layer (numerical)
     - **must** exist in the master.data_layer table under the 'data_layer_id' column
-    - Layer 1 = Domestic. If fishing_entity_id = is_home_eez_of_fishing_entity_id, then layer should be 1.
-    - Layer 2 = Foreign. If fishing_entity_id <> is_home_eez_of_fishing_entity_id, then layer should be 2. **Note** that sector **must** be Industrial in this case.
+    - Layer 1 = Domestic. If fishing_entity_id = is_home_eez_of_fishing_entity_id in the master.eez table, then layer should be 1.
+    - Layer 2 = Foreign. If fishing_entity_id <> is_home_eez_of_fishing_entity_id in the master.eez table, then layer should be 2. **Note** that sector **must** be Industrial in this case.
     - Layer 3 = Large pelagics. If sector = Industrial, and taxon_name appears in the master.layer3_taxon table, then layer should be 3. This should **not** be in the recon.raw_catch table.
 
   - sector (character)  
