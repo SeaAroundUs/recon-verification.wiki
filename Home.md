@@ -5,7 +5,8 @@
 
 ### Browse & Upload
 - [Normalization](https://github.com/SeaAroundUs/recon-verification/wiki/Normalizations)
-- [Normalize & Commit workflows](https://github.com/SeaAroundUs/recon-verification/wiki/Normalize-&-Commit-workflows) 
+- [Normalize & Commit workflows](https://github.com/SeaAroundUs/recon-verification/wiki/Normalize-&-Commit-workflows)
+- [Integrating Data](https://github.com/SeaAroundUs/recon-verification/wiki/Integrating-Data)
 
 ### Lookup Tables
 
