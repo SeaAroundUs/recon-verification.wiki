@@ -31,4 +31,39 @@ It is **essential** you use Google Chrome when integrating data via the recon to
 
   - Click the green Select data file button and browse to the document you need to upload.
 
-  - Once selected, you will see the ‘Upload a new file’ change to ‘Uploading file.’ When it returns to the ‘Upload a new file’ state, then your data has successfully uploaded.
+  - Once selected, you will see the ‘Upload a new file’ change to ‘Uploading file.’ When it returns to the ‘Upload a new file’ state, then your data has successfully uploaded. If the file fails to upload, [troubleshoot](https://github.com/SeaAroundUs/lore/wiki/Integration-Errors) accordingly.
+
+    - The source_file_id can be tracked in the recon.file_upload table. When a file fails to upload, the system still creates a source file entry:  
+
+```sql 
+select * from recon.file_upload where id=25; 
+delete from recon.file_upload where id=25;
+```
+
+* Below there is a Normalize uploaded source file section. In the drop down menu, select your newly uploaded file and click the blue Normalize source file button. Depending on the size of your file, it may take some time to fully normalize. You can track this by running a select query on the database for your imported data: 
+
+```sql
+select * from recon.raw_catch where source_file_id=25;
+```
+
+* Alternatively, for very large data sets, you can normalize via the following query:
+
+```sql
+select recon.normalize_raw_catch_by_ids(array_agg(id)) from recon.raw_catch where source_file_id = 25;
+```
+
+# Reviewing Uploaded Data
+
+* Navigate to the Health tab: http://qa1.recon.seaaroundus.org/data_ingest/health/
+
+  - You can refresh each error individually by clicking on the time stamp or you can refresh all validation rules with the [SQL Processor Tool](https://github.com/SeaAroundUs/db-tools/wiki/SQL-Processor)
+
+  - On the Raw Catch and Catch tabs, you can generate a list of ids with errors by clicking on the row number. On the Distribution tab, you can generate a list of taxon keys with errors by clicking on the row number. You can also generate a working set on Raw Catch by clicking on the description of the error
+
+    - Errors than encompass only a few rows can be fixed by generating a working set directly from the Health page or as sub sets on the Browse and Upload tab.
+
+    - Errors that encompass many rows can be fixed directly onto the data base with `update` or `delete` queries.
+
+    - **Regardless of the method, you must remember to normalize any data that you have modified.**
+
+  - As you implement fixes, refresh the validation rules until there are 0 errors.
