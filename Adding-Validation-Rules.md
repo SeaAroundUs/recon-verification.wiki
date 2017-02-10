@@ -40,7 +40,7 @@ Refer to: [Importing tables from different servers] (https://github.com/SeaAroun
 
 *   Open your migration script and run it against the QA server.
 
-   - `psql -h (server) -f (.sql migration file) (user) (database)`
+    - cd to the location of the migration script then run:  `psql -h (server) -f (.sql migration file) (user) (database)`
 
 *   Commit all of your changes to code as well as your running migration script to GIT.
 
