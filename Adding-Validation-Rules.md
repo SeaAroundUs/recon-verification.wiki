@@ -40,6 +40,8 @@ Refer to: [Importing tables from different servers] (https://github.com/SeaAroun
 
 *   Open your migration script and run it against the QA server.
 
+- `psql -h (server) -f (.sql migration file) (user) (database)`
+
 *   Commit all of your changes to code as well as your running migration script to GIT.
 
     - In summary, we made three changes: A) populate_recon.sql in the int-db; B) view_recon.sql in the int-db; and C) warning_error.py in the data_ingest subdir of recon-verification
