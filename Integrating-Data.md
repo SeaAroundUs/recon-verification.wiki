@@ -52,6 +52,10 @@ select * from recon.raw_catch where source_file_id=25;
 select recon.normalize_raw_catch_by_ids(array_agg(id)) from recon.raw_catch where source_file_id = 25;
 ```
 
+# Troubleshooting
+
+In the event that the integration fails, refer to the [troubleshoot](https://github.com/SeaAroundUs/lore/wiki/Integration-Errors) document.
+
 # Reviewing Uploaded Data
 
 * Navigate to the Health tab: http://qa1.recon.seaaroundus.org/data_ingest/health/
