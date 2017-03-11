@@ -19,6 +19,13 @@ select * from recon.raw_catch where reference_id=130;
 delete from recon.raw_catch where reference_id=130;
 ```
 
+# DB Maintenance
+
+If you are integrating large sets of data, ensure that the raw_catch table does not exceed maximum capacity. To do this, 
+
+1. keep track: `select * from schema_v('recon');`
+2. run vacuums to reclaim storage : `vacuum full analyze recon.raw_catch;`
+
 # Uploading New Data
 
 It is **essential** you use Google Chrome when integrating data via the recon tool to avoid some compatibility issues
