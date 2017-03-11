@@ -12,14 +12,13 @@
 
 2.  You get these two lines in the explain output:
 
-    - Note that the cost figures are pretty esoteric. Our focus will be the rows figure. It tells you how many rows that operation will be processing. Another indication of optimization is the run time of each executed query. When the UI makes a call to the middle-tier (MT) API to get data for each page, if the MT does not return in a pre-determined timeout threshold, the UI will present you with a gateway timeout error (which is approximately two minutes).
-<br><br>
-
     ```
     Seq Scan on raw_catch rc  (cost=0.00..1176654418039.36 rows=2724010 width=12)
 
     Seq Scan on taxon_distribution t  (cost=0.00..266274.08 rows=14525508 width=4)
     ```
+
+    - Note that the cost figures are pretty esoteric. Our focus will be the rows figure. It tells you how many rows that operation will be processing. Another indication of optimization is the run time of each executed query. When the UI makes a call to the middle-tier (MT) API to get data for each page, if the MT does not return in a pre-determined timeout threshold, the UI will present you with a gateway timeout error (which is approximately two minutes).
 
 3.  Currently, the table is being scanned sequentially from beginning to end. Somehow, we need a query that can make use of the existing taxon_key index in each of the two tables. First off, we know the number of distinct taxon_key is finite and relatively small (3000 or less). So, if we have a WITH clause to pre-compute the list of distinct taxon keys from the taxon_distribution table then we can use that distinct list to join up with the raw_catch table. We can use that distinct list to join up with the raw_catch table, essentially querying a 6.5 million row table join to a WITH table that only has 2000 rows or less.
 
