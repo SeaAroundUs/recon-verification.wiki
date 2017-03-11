@@ -58,5 +58,5 @@
   ```
 
 ---
-### Remember, the goal: <br><br>1) reduce the number of rows each operation processes; and <br><br>2) reduce the run time below the timeout threshold. 
+## Remember, the goals: <br><br>1) to create or make use of pre-existing indexes <br><br> 2) to reduce the number of rows each operation processes <br><br> 3) to reduce the run time below the timeout threshold
 ---
