@@ -11,7 +11,7 @@
   ```
 2.  You get these two lines in the explain output:
 
-    - Note that the cost figures are pretty esoteric. Our focus will be the rows figure. It tells you how many rows that operation will be processing. Another indication of optimization is the run time of each executed query.    
+    - Note that the cost figures are pretty esoteric. Our focus will be the rows figure. It tells you how many rows that operation will be processing. Another indication of optimization is the run time of each executed query. When the UI makes a call to the middle-tier (MT) API to get data for each page, if the MT does not return in a pre-determined timeout threshold, the UI will present you with a gateway timeout error (which is approximately two minutes).  
    
    ```
    Seq Scan on raw_catch rc  (cost=0.00..1176654418039.36 rows=2724010 width=12)
@@ -53,3 +53,7 @@
   ```
   Index Only Scan using raw_catch_taxon_key_amount_idx on raw_catch  (cost=0.43..216429.96 rows=6744321 width=12)
   ```
+
+---
+### Remember, the goal is to 1) reduce the number of rows each operation processes; and 2) reduce the run time below the timeout threshold. 
+---
