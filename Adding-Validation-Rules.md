@@ -1,6 +1,6 @@
 # Stage 1: Adding a Validation Rule
 
-**You will need to create an evolving migration script during this process as the changes to the code below will be run in QA (and again in prod): [Sample Migration Script] (https://github.com/SeaAroundUs/integration-database/blob/master/migration/2016-08-26_Validation_Rules_batch.sql)**
+**You will need to create an evolving migration script during this process as the changes to the code below will be run in QA (and again in prod). A migration script is used to describe incremental changes to be made to a live database (a bread-crumb trail). For example: [Sample Migration Script] (https://github.com/SeaAroundUs/integration-database/blob/master/migration/2016-08-26_Validation_Rules_batch.sql)**
 
 *   To view the current list of validation rules, execute: ```select * from recon.validation_rule order by rule_id;```
 
