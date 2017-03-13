@@ -38,6 +38,10 @@ Refer to: [Importing tables from different servers] (https://github.com/SeaAroun
 
 # Stage 3: Committing to QA and Prod
 
+*   Commit and push your migration script to GIT in the correct repo. Other members of the team need to review and test the changes that have been proposed.
+
+    - Note that scripts in the migration directory can be hooked to a jenkins build and executed via jenkins as well
+
 *   Open your migration script and run it against the QA server.
 
     - cd to the location of the migration script then run:  `psql -h (server) -f (.sql migration file) (user) (database)`
