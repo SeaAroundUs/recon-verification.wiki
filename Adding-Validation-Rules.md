@@ -1,3 +1,15 @@
+# Summary
+
+- [x] Change code
+- [x] Test on local
+- [x] Commit/push code to GIT (migration script) for testing
+- [x] Run migration script on QA
+- [x] Test on QA
+- [x] Run migration script on Prod
+- [x] Test on prod
+
+Note that steps can re-iterate too. For instance, if everything passes up to step 6 then fails, you will need to tweak and repeat some prior steps again until it is perfect.
+
 # Stage 1: Adding a Validation Rule
 
 **You will need to create an evolving migration script during this process as the changes to the code below will be run in QA (and again in prod). A migration script is used to describe incremental changes to be made to a live database (a bread-crumb trail). For example: [Sample Migration Script] (https://github.com/SeaAroundUs/integration-database/blob/master/migration/2016-08-26_Validation_Rules_batch.sql)**
