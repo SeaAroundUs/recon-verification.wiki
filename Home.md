@@ -11,7 +11,7 @@ Recon (WhaleShark) refers to the suite of tools and processes that help manage d
 - [Integrating Data](https://github.com/SeaAroundUs/recon-verification/wiki/Integrating-Data)
 
 ### Lookup Tables
-
+- [[Admin pages and lookups]]
 
 ### Health
 - [Validation Rules](https://github.com/SeaAroundUs/recon-verification/wiki/Validation-Rules)
