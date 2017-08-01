@@ -1,6 +1,6 @@
 # Welcome to the recon-verification
 
-WhaleShark (recon) refers to the suite of tools and processes that help manage data for Sea Around Us from input to display and download on the web. This wiki page contains links to key WhaleShark components.
+Recon (WhaleShark) refers to the suite of tools and processes that help manage data for Sea Around Us from input to display and download on the web. This wiki page contains links to key WhaleShark components.
 
 - [Overview of Python code](https://github.com/SeaAroundUs/recon-verification/wiki/Overview-of-Python-code)
 - [Frequently Asked Questions](https://github.com/SeaAroundUs/recon-verification/wiki/FAQ) (Note, this is as much for end-user as anything. So, if you have other questions, please add those question(s) to this page.)
