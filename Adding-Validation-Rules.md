@@ -33,7 +33,7 @@ Note that steps can re-iterate too. For instance, if everything passes up to ste
 *   In the validation_rule table, focus on the new rule: ```select * from recon.validation_rule where rule_id=xxx;```
 *   To create the underlying view, open view_recon.sql in the int-db repo and navigate to the section that corresponds with your new rule. Follow the template of previous views. Note that the name of the view should match the table name used in the populate_recon.sql file. Execute to entire create statement to add this view.
 
-    - This query **must** be optimized as it will be run against databases that span millions of rows. Refer to: [Optimizing Queries] (https://github.com/SeaAroundUs/recon-verification/wiki/Optimizing-Queries).
+    - This query **must** be optimized as it will be run against databases that span millions of rows. Refer to: [Optimizing Queries](https://github.com/SeaAroundUs/recon-verification/wiki/Optimizing-Queries).
 
 *   Open the warning_error.py file in the data_ingest sub-directory of the recon-verification repo. Follow the template of previous error views. Note that the message and view should match the populate_recon.sql file. Then, scroll to the bottom and add the class and its properties.
 
