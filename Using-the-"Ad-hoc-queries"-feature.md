@@ -1,7 +1,7 @@
 # Ad hoc queries
 ![](https://raw.githubusercontent.com/SeaAroundUs/recon-verification/master/wiki_images/title_bar.png)
 
-This section is meant to allow users to run SQL queries to update and delete rows in a controlled, recorded manner. Ad hoc queries are not meant for `SELECT` queries, please use the [Custom views](http://recon.seaaroundus.org/data_ingest/custom/) feature for this.
+This section is meant to allow users to run SQL queries to update and delete rows in a controlled, recorded manner. ~~Ad hoc queries are not meant for `SELECT` queries, please use the [Custom views](http://recon.seaaroundus.org/data_ingest/custom/) feature for this.~~
 
 ### Adding a new query
 New queries are stored in the database. You can use the link found under the page header: 
